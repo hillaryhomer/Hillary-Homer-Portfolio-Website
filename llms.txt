@@ -31,8 +31,8 @@ Social media marketing, content planning, copywriting, AI video production, Meta
 Indonesian (native), English, Mandarin (intermediate).
 
 ## Links
-- Portfolio (English): https://hillaryhomer.github.io/Hillary-Homer-Portfolio-Website/
-- Portfolio (Indonesian): https://hillaryhomer.github.io/Hillary-Homer-Portfolio-Website/?lang=id
-- CV: https://hillaryhomer.github.io/Hillary-Homer-Portfolio-Website/assets/Hillary-Homer-CV.pdf
+- Portfolio (English): https://hillaryhomerportfolio.netlify.app/
+- Portfolio (Indonesian): https://hillaryhomerportfolio.netlify.app/?lang=id
+- CV: https://hillaryhomerportfolio.netlify.app/assets/Hillary-Homer-CV.pdf
 - LinkedIn: https://www.linkedin.com/in/hillary-homer
 - Email: hillaryhomerr@gmail.com
