@@ -1,0 +1,1 @@
+Semua aset sudah lengkap. Tinggal upload folder ini ke Netlify.

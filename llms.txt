@@ -1,0 +1,38 @@
+# Hillary Homer: Marketing & IT Portfolio
+
+> Hillary Homer is a Content Planning Intern at PT SKS Indonesia and a Bachelor of Computer Science (Cyber Security) student at the University of Wollongong, delivered through SIM in Singapore (expected graduation 2027). She works across social media content marketing and web development, and is open to marketing, content and IT internships.
+
+## Marketing & Content
+- Content Planning Intern, PT SKS Indonesia (current, until Dec 2026): plans short-form videos, carousels and single posts; writes scripts for AI-assisted videos, post briefs, captions and hashtags. Planned 51 pieces of content in 16 weeks (17 short videos, 17 carousels, 17 single posts), 100% approved, for Instagram, TikTok, Facebook, YouTube and LinkedIn.
+- Brands: Kapsuma, Jakeni, Hotungpien (traditional health products).
+- Digital Marketer Project-Based Internship, LifeVitae x Rakamin Academy (6 Jul - 4 Aug 2026): “Autopilot Mode” Instagram giveaway campaign: big idea, awareness/engagement/conversion objectives, 6-slide carousel (hook, self-check, solution, giveaway, how to join, CTA) promoting LifeVitae's Strength Finder; average score 83.02 (Excellent).
+- AI-generated mini campaign (personal concept, not affiliated with Nestlé) for Nescafé Classic: 15-second AI video “Hot or Iced: One Pack, Two Coffees”, “Ice first?” 3-slide iced-coffee how-to carousel, and “Same kitchen. Different orders.” single post; concept, copy, storyboard/prompts, art direction and AI image/video generation.
+
+## IT & Web Development
+Workflow: AI-assisted development (vibe coding). Design in Figma and Google Stitch, build with Antigravity, Lovable and VS Code, backend on Supabase, deploy on Vercel and Netlify.
+- NeyQo: personal finance, budget and goals web app (purchase simulator, category budgets, locked emergency fund, receipt scan, CSV import, planner, habit tracker, notes, AI assistant; bilingual EN/ID), built during the Codepolitan Vibe Coding Bootcamp (Oct 2026): https://www.neyqo.my.id/
+- KosKita: responsive boarding-house rental web app built with AI-assisted development (listings, booking flow, owner/renter dashboards, role-based login): https://affordablekos.netlify.app/
+- Happus: Coolify-inspired SaaS landing page recreation with an original brand, built with AI-assisted development: https://replikacoolify.netlify.app/
+- FundEx Mobile Landing Page Redesign: UI/UX redesign in Figma for young workers aged 20-30 (moodboard, wireframe, high-fidelity design, mini design system).
+- This portfolio: bilingual (English/Indonesian), light/dark mode, SEO-ready, built with AI-assisted development.
+- Project management practice with Google Workspace.
+
+## Certificates
+- Vibe Coding Bootcamp, Codepolitan (Oct 8, 2026; ID CPVC-BC/2026/X/0069): built an AI-powered app from product planning to development, AI integration and deployment (NeyQo)
+- Google Project Management Professional Certificate (Jul 3, 2026)
+- Digital Marketer Project-Based Internship, LifeVitae x Rakamin Academy (Aug 4, 2026)
+- Digital Marketing for BNSP Certification Preparation, YEC (Jul 14, 2026)
+- Public Speaking with Canva, Coursera (Jun 11, 2026)
+
+## Skills
+Social media marketing, content planning, copywriting, AI video production, Meta Ads, Google Ads, Google Trends, keyword research, Canva, CapCut, Figma, UI/UX design (wireframing, design systems), HTML, CSS, JavaScript, responsive web design, Agile/Scrum, project management, vibe coding (AI-assisted development), AI integration, deployment.
+
+## Languages
+Indonesian (native), English, Mandarin (intermediate).
+
+## Links
+- Portfolio (English): https://hillaryhomerportfolio.netlify.app/
+- Portfolio (Indonesian): https://hillaryhomerportfolio.netlify.app/?lang=id
+- CV: https://hillaryhomerportfolio.netlify.app/assets/Hillary-Homer-CV.pdf
+- LinkedIn: https://www.linkedin.com/in/hillary-homer
+- Email: hillaryhomerr@gmail.com
